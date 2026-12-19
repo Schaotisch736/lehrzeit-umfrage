@@ -151,6 +151,7 @@ const ALLE_SEITEN = [
     return [
       KLASSE ? el("p", {}, "Du warst mit uns in der Berufsschule, deshalb gehörst du dazu.") : null,
       el("p", {}, "Dafür brauchen wir deine Geschichten. Tipp Vorschläge an oder schreib selbst etwas. Du kannst jede Frage auslassen, es dauert etwa 10 Minuten."),
+      el("p", { class: "ehrlich" }, "Bitte antworte ehrlich. Nur mit echten Geschichten wird der Anime so, wie es wirklich war."),
       el("div", { class: "frage" }, el("label", { for: "name" }, "Wie sollst du im Anime heißen?"), name),
       hak("Ich bin einverstanden, dass ich als gezeichnete Figur vorkomme.", s.ja, (v) => { s.ja = v; merken(); }),
       el("h2", {}, "Was passiert mit deinen Antworten?"),
