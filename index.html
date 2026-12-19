@@ -20,7 +20,9 @@ p{color:var(--leise);margin-top:10px}
 .balken{height:6px;border-radius:3px;background:#dfe3ea;margin-bottom:22px;overflow:hidden}
 .balken div{height:100%;background:var(--blau);transition:width .2s ease-out}
 .frage{margin-top:28px;border:0;padding:0;min-width:0}
-.frage>label,.frage>legend{display:block;font-weight:600;padding:0}
+.frage>label:not(.hak){display:block;font-weight:600;padding:0}
+.fett{font-weight:600}
+.teil{margin-top:16px}.teil input,.teil textarea{margin-top:6px}
 .hinweis{font-size:15px;color:var(--leise);margin-top:2px}
 input[type=text],textarea{width:100%;font:inherit;color:inherit;border:1px solid var(--rand);border-radius:10px;padding:12px;margin-top:10px;background:#fff}
 textarea{min-height:92px;resize:vertical;display:block}
@@ -32,7 +34,7 @@ button{font:inherit;cursor:pointer;touch-action:manipulation}
 .mehr{border:0;background:none;color:var(--blau);text-decoration:underline;min-height:44px;padding:9px 6px}
 .hak{display:flex;gap:12px;align-items:flex-start;margin-top:14px;padding:6px 0;cursor:pointer}
 .hak input{flex:none;width:24px;height:24px;margin:0;accent-color:var(--blau)}
-.knoepfe{display:flex;gap:12px;margin-top:36px}
+.knoepfe{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
 .weiter{flex:1;border:0;border-radius:12px;background:var(--knopf);color:#fff;font-weight:700;padding:15px}
 .zurueck{border:1px solid var(--rand);border-radius:12px;background:#fff;color:var(--text);padding:15px 18px}
 button:disabled{opacity:.55;cursor:default}
@@ -54,6 +56,6 @@ button:disabled{opacity:.55;cursor:default}
 <body>
 <main id="app"></main>
 <noscript><p style="padding:20px">Für die Umfrage muss JavaScript eingeschaltet sein.</p></noscript>
-<script src="umfrage.js"></script>
+<script src="umfrage.js?3"></script>
 </body>
 </html>
